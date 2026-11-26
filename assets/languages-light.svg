@@ -1,0 +1,167 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="600"
+         height="220"
+         viewBox="0 0 600 220">
+
+      
+    <rect width="600" height="220"
+          fill="#D9D4B9"
+          stroke="#AAA58F"/>
+    
+    <defs>
+
+      <pattern id="grid" width="18" height="18"
+               patternUnits="userSpaceOnUse">
+
+        <path d="M 18 0 L 0 0 0 18"
+              fill="none"
+              stroke="#BDB8A1"
+              stroke-width="0.5"/>
+
+      </pattern>
+
+      <pattern id="dots" width="9" height="9"
+               patternUnits="userSpaceOnUse">
+
+        <circle cx="1" cy="1" r="0.6"
+                fill="#696657"/>
+
+      </pattern>
+
+      <clipPath id="bar-clip">
+
+        <rect x="22" y="112"
+              width="556"
+              height="16"/>
+
+      </clipPath>
+
+    </defs>
+
+    <rect width="600" height="220"
+          fill="url(#grid)" opacity="0.32"/>
+
+    <rect width="600" height="220"
+          fill="url(#dots)" opacity="0.12"/>
+    
+    <text x="22" y="19"
+          fill="#696657"
+          font-family="monospace"
+          font-size="9">
+
+      ▦ MAP   ▦ QUESTS   ▦ ITEMS   ▦ SYSTEM
+
+    </text>
+
+    <text x="578" y="19"
+          text-anchor="end"
+          fill="#77715F"
+          font-family="monospace"
+          font-size="9">
+
+      UNIT 01
+
+    </text>
+    
+    <line x1="22" y1="29"
+          x2="578" y2="29"
+          stroke="#AAA58F"/>
+    
+    <text x="22" y="61"
+          fill="#36352E"
+          font-family="monospace"
+          font-size="25"
+          font-weight="bold">
+
+      Programming Languages
+
+    </text>
+    
+    <text x="22" y="91"
+          fill="#696657"
+          font-family="monospace"
+          font-size="9">
+
+      ↑ SORT: USAGE
+
+    </text>
+
+    <text x="578" y="91"
+          text-anchor="end"
+          fill="#696657"
+          font-family="monospace"
+          font-size="9">
+
+      STATUS: VERIFIED
+
+    </text>
+    
+    <rect x="22" y="112"
+          width="556" height="16"
+          fill="#C6C1A9"/>
+    
+            <rect x="22.000" y="112"
+                  width="554.315"
+                  height="16"
+                  fill="#777568"
+                  clip-path="url(#bar-clip)"/>
+            
+            <rect x="576.315" y="112"
+                  width="1.685"
+                  height="16"
+                  fill="#B98275"
+                  clip-path="url(#bar-clip)"/>
+            
+        <rect x="22.0" y="148"
+              width="11" height="11"
+              fill="#777568"/>
+
+        <text x="40.0" y="158"
+              fill="#36352E"
+              font-family="monospace"
+              font-size="11">
+
+          Lua 99.70%
+
+        </text>
+        
+        <rect x="300.0" y="148"
+              width="11" height="11"
+              fill="#B98275"/>
+
+        <text x="318.0" y="158"
+              fill="#36352E"
+              font-family="monospace"
+              font-size="11">
+
+          Rust 0.30%
+
+        </text>
+        
+    <line x1="22" y1="190"
+          x2="578" y2="190"
+          stroke="#AAA58F"/>
+
+    <text x="22" y="207"
+          fill="#77715F"
+          font-family="monospace"
+          font-size="9">
+
+      NO ERROR
+
+    </text>
+
+    <text x="578" y="207"
+          text-anchor="end"
+          fill="#696657"
+          font-family="monospace"
+          font-size="9">
+
+      YORHA SYSTEM // 01
+
+    </text>
+    
+
+    </svg>
+    
