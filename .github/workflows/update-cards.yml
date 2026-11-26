@@ -2,7 +2,7 @@ name: Update Card Assets
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 0 * * *"
 
   workflow_dispatch:
 
@@ -15,19 +15,19 @@ jobs:
 
     steps:
       - name: Checkout profile
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: profile
 
       - name: Checkout card generator
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: yorha-dev/yorha_card_generator
           path: generator
           ref: main
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.14'
 
